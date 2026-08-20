@@ -1,0 +1,12 @@
+{
+  "name": "bagibagi-roblox-bridge",
+  "version": "1.0.0",
+  "description": "Jembatan webhook BagiBagi ke Roblox (Club Kosong)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
